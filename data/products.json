@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "slug": "wireless-headphones",
+    "name": "Wireless Headphones",
+    "price": 2999,
+    "category": "Electronics",
+    "description": "Noise-cancelling over-ear headphones with Bluetooth connectivity and 30-hour battery life.",
+    "inventory": 10,
+    "lastUpdated": "2025-10-01",
+    "image": "https://images.unsplash.com/photo-1580894908361-967195033215?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "slug": "smartwatch-pro",
+    "name": "Smartwatch Pro",
+    "price": 4999,
+    "category": "Wearables",
+    "description": "Track your health, sleep, and notifications with this stylish smartwatch.",
+    "inventory": 15,
+    "lastUpdated": "2025-10-02",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "slug": "4k-smart-tv",
+    "name": "4K Smart TV",
+    "price": 34999,
+    "category": "Home Appliances",
+    "description": "Ultra HD LED Smart TV with HDR, Dolby Audio, and all major streaming apps built-in.",
+    "inventory": 5,
+    "lastUpdated": "2025-10-10",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "slug": "wireless-keyboard",
+    "name": "Wireless Keyboard",
+    "price": 1599,
+    "category": "Accessories",
+    "description": "Slim and silent wireless keyboard with 2-year battery life.",
+    "inventory": 20,
+    "lastUpdated": "2025-10-05",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "slug": "dslr-camera",
+    "name": "DSLR Camera",
+    "price": 42999,
+    "category": "Cameras",
+    "description": "24MP DSLR camera with interchangeable lenses and 4K recording support.",
+    "inventory": 8,
+    "lastUpdated": "2025-10-12",
+    "image": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 7,
+    "slug": "iphone-16-pro",
+    "name": "iPhone 16 Pro",
+    "price": 89999,
+    "category": "Mobile",
+    "description": "Latest iPhone with A18 chip, Dynamic Island, and advanced triple-lens camera system.",
+    "inventory": 12,
+    "lastUpdated": "2025-10-20",
+    "image": "https://images.unsplash.com/photo-1661956602116-aa6865609028?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 8,
+    "slug": "macbook-air-m3",
+    "name": "MacBook Air M3",
+    "price": 119999,
+    "category": "Laptops",
+    "description": "Ultra-thin laptop powered by Apple's M3 chip with a 13.6-inch Liquid Retina display.",
+    "inventory": 9,
+    "lastUpdated": "2025-10-21",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 11,
+    "slug": "gaming-laptop-rtx",
+    "name": "Gaming Laptop RTX",
+    "price": 99999,
+    "category": "Computers",
+    "description": "Powerful laptop with RTX 4060 GPU, 144Hz display, and RGB keyboard.",
+    "inventory": 6,
+    "lastUpdated": "2025-10-18",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 12,
+    "slug": "dslr-tripod",
+    "name": "DSLR Tripod",
+    "price": 1299,
+    "category": "Photography",
+    "description": "Lightweight aluminum tripod with 3-way pan head for perfect camera stability.",
+    "inventory": 22,
+    "lastUpdated": "2025-10-14",
+    "image": "https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=600&q=80"
+  }
+]
