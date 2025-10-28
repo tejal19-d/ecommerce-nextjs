@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#  E-Commerce Dashboard – Next.js Assignment
 
-## Getting Started
+A simple and dynamic **E-Commerce Management System** built using **Next.js (App Router)**.  
+This project includes product listing, admin management, an interactive dashboard, and a working cart system.
 
-First, run the development server:
+---
+
+##  How to Run the Project
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Then open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ Rendering Strategy
+Page	Rendering Type	Reason
+/ (Home)	Client-Side Rendering (CSR)	Enables live cart updates and interactivity
+/products/[slug]	CSR	Fetches product data dynamically for details
+/admin	CSR	Allows adding/deleting products in real time
+/dashboard	CSR	Displays updated stats from backend instantly
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+ Data Handling
+Product data stored in: data/products.json
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+APIs handled via: /app/api/products/route.ts
 
-## Learn More
+Supports full CRUD operations:
 
-To learn more about Next.js, take a look at the following resources:
+GET – Fetch all products
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+POST – Add new product
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+PUT – Update product
 
-## Deploy on Vercel
+DELETE – Remove product
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Cart state managed globally using React Context API
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ Database Setup
+No external database is required.
+The application reads and writes data from the data/products.json file, simulating a local database.
+
+ Features
+Product listing with image and description
+
+Add, edit, and delete products (Admin Panel)
+
+Dynamic cart with item counter and “Buy Now” option
+
+Interactive dashboard showing stats and revenue
+
+Dark mode modern UI design
+
+Author
+Tejal Deshmukh
+B.E. Computer Science and Engineering
